@@ -1,5 +1,5 @@
 /*
- * Document Viewer region plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Document Viewer region plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.documentViewer.init( regionId ) is called by the render procedure. It reads the settings and the
  * document list from the JSON block #<regionId>_documents and builds the viewer in #<regionId>_viewer:

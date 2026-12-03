@@ -1,4 +1,4 @@
--- Document Viewer region plug-in (TechRevX, www.techrevx.com)
+-- Document Viewer region plug-in (Aamir Sohail)
 -- render: writes the viewer container and a JSON block with the settings and the document list
 --         (no file contents), then calls techrevx.documentViewer.init (document-viewer.js).
 -- ajax:   x01 = LIST     returns the document list again (refresh)
